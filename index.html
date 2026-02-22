@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>os_amigos Production</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    background:#0a0a0a;
+    font-family:'Orbitron',sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.panel{
+    width:320px;
+    background:rgba(20,0,0,0.9);
+    border:2px solid #ff0000;
+    border-radius:20px;
+    box-shadow:0 0 30px #ff0000;
+    padding:20px;
+    color:white;
+    position:relative;
+}
+
+.title{
+    text-align:center;
+    font-size:18px;
+    margin-bottom:15px;
+    color:#ff3b3b;
+    text-shadow:0 0 10px red;
+}
+
+.tabs{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+.tab{
+    flex:1;
+    margin:2px;
+    padding:8px;
+    text-align:center;
+    background:#111;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.tab.active{
+    background:#ff0000;
+    box-shadow:0 0 10px red;
+}
+
+.option{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:8px 0;
+    font-size:13px;
+}
+
+.slider{
+    width:100%;
+}
+
+.button{
+    width:100%;
+    margin-top:10px;
+    padding:10px;
+    background:#ff0000;
+    border:none;
+    border-radius:12px;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 0 15px red;
+}
+
+.floating{
+    position:absolute;
+    top:-15px;
+    right:-15px;
+    background:#ff0000;
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    box-shadow:0 0 10px red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="panel">
+<div class="floating"></div>
+
+<div class="title">os_amigos Production</div>
+
+<div class="tabs">
+<div class="tab active">Main</div>
+<div class="tab">Config</div>
+<div class="tab">Extra</div>
+</div>
+
+<div class="option">
+<span>Precision Mode</span>
+<input type="checkbox" checked>
+</div>
+
+<div class="option">
+<span>Smart Lock</span>
+<input type="checkbox">
+</div>
+
+<div class="option">
+<span>Recoil Control</span>
+<input type="checkbox">
+</div>
+
+<div class="option">
+<span>Detection Radius</span>
+</div>
+
+<input type="range" min="0" max="100" value="50" class="slider">
+
+<button class="button">INITIALIZING...</button>
+
+</div>
+
+</body>
+</html>
